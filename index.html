@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LearnHub - Online Learning Platform</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <i class="fas fa-graduation-cap"></i>
+                <span>LearnHub</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="active">Courses</a></li>
+                <li><a href="instructor-dashboard.html">Teach</a></li>
+                <li><a href="#" id="userMenu">My Learning</a></li>
+            </ul>
+            <div class="nav-actions" id="navActions">
+                <button class="btn btn-outline" onclick="location.href='login.html'">Login</button>
+                <button class="btn btn-primary" onclick="location.href='register.html'">Sign Up</button>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="container">
+            <h1>Learn Without Limits</h1>
+            <p>Discover thousands of courses from expert instructors</p>
+            <div class="search-bar">
+                <i class="fas fa-search"></i>
+                <input type="text" id="searchInput" placeholder="What do you want to learn?">
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="filters-section">
+            <div class="filter-tags">
+                <button class="tag-btn active" data-tag="all">All</button>
+                <button class="tag-btn" data-tag="programming">Programming</button>
+                <button class="tag-btn" data-tag="design">Design</button>
+                <button class="tag-btn" data-tag="business">Business</button>
+                <button class="tag-btn" data-tag="marketing">Marketing</button>
+                <button class="tag-btn" data-tag="data-science">Data Science</button>
+            </div>
+            <div class="filter-sort">
+                <select id="sortBy">
+                    <option value="popular">Most Popular</option>
+                    <option value="newest">Newest</option>
+                    <option value="rating">Highest Rated</option>
+                </select>
+            </div>
+        </section>
+
+        <section class="courses-grid" id="coursesGrid"></section>
+
+        <div class="pagination" id="pagination">
+            <button class="btn-page" id="prevPage"><i class="fas fa-chevron-left"></i></button>
+            <button class="btn-page page-num" data-page="1">1</button>
+            <button class="btn-page page-num" data-page="2">2</button>
+            <button class="btn-page page-num" data-page="3">3</button>
+            <button class="btn-page page-num" data-page="4">4</button>
+            <button class="btn-page page-num" data-page="5">5</button>
+            <button class="btn-page" id="nextPage"><i class="fas fa-chevron-right"></i></button>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 LearnHub. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>

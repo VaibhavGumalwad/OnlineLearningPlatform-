@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Course Detail - LearnHub</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="course-detail.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand" onclick="location.href='index.html'">
+                <i class="fas fa-graduation-cap"></i>
+                <span>LearnHub</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Courses</a></li>
+                <li><a href="instructor-dashboard.html">Teach</a></li>
+                <li><a href="#">My Learning</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="btn btn-outline" onclick="location.href='login.html'">Login</button>
+            </div>
+        </div>
+    </nav>
+
+    <div class="course-header">
+        <div class="container">
+            <h1>Complete Web Development Bootcamp</h1>
+            <p>Learn HTML, CSS, JavaScript, React, Node.js and build real-world projects</p>
+            <div class="course-stats">
+                <span><i class="fas fa-star"></i> 4.8 (2,340)</span>
+                <span><i class="fas fa-user"></i> 15,420 students</span>
+                <span><i class="fas fa-clock"></i> Updated 12/2023</span>
+            </div>
+            <button class="btn btn-primary btn-lg"><i class="fas fa-play-circle"></i> Enroll Now</button>
+        </div>
+    </div>
+
+    <main class="container course-main">
+        <div class="course-content-area">
+            <div class="tabs">
+                <button class="tab-btn active" data-tab="curriculum">Curriculum</button>
+                <button class="tab-btn" data-tab="overview">Overview</button>
+                <button class="tab-btn" data-tab="reviews">Reviews</button>
+            </div>
+
+            <div class="tab-content active" id="curriculum">
+                <div class="curriculum-section">
+                    <div class="section-header" onclick="toggleSection(this)">
+                        <div>
+                            <h3>Section 1: Introduction to Web Development</h3>
+                            <span class="section-info">5 lessons • 45 min</span>
+                        </div>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="section-lessons">
+                        <div class="lesson-item">
+                            <i class="fas fa-play-circle"></i>
+                            <span>Welcome to the Course</span>
+                            <span class="lesson-duration">5:30</span>
+                        </div>
+                        <div class="lesson-item">
+                            <i class="fas fa-play-circle"></i>
+                            <span>Setting Up Development Environment</span>
+                            <span class="lesson-duration">12:45</span>
+                        </div>
+                        <div class="lesson-item quiz-item">
+                            <i class="fas fa-question-circle"></i>
+                            <span>Section 1 Quiz</span>
+                            <span class="lesson-duration">5 questions</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="curriculum-section">
+                    <div class="section-header" onclick="toggleSection(this)">
+                        <div>
+                            <h3>Section 2: HTML & CSS Fundamentals</h3>
+                            <span class="section-info">8 lessons • 1h 20min</span>
+                        </div>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="section-lessons" style="display: none;">
+                        <div class="lesson-item">
+                            <i class="fas fa-play-circle"></i>
+                            <span>HTML Elements and Structure</span>
+                            <span class="lesson-duration">15:30</span>
+                        </div>
+                        <div class="lesson-item quiz-item">
+                            <i class="fas fa-question-circle"></i>
+                            <span>HTML & CSS Quiz</span>
+                            <span class="lesson-duration">8 questions</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tab-content" id="overview">
+                <h2>What you'll learn</h2>
+                <ul class="learning-objectives">
+                    <li><i class="fas fa-check"></i> Build responsive websites with HTML5 and CSS3</li>
+                    <li><i class="fas fa-check"></i> Master JavaScript and modern ES6+ features</li>
+                    <li><i class="fas fa-check"></i> Create dynamic web apps with React</li>
+                    <li><i class="fas fa-check"></i> Build backend APIs with Node.js</li>
+                </ul>
+            </div>
+
+            <div class="tab-content" id="reviews">
+                <div class="review-item">
+                    <div class="review-header">
+                        <div class="reviewer-avatar">AS</div>
+                        <div>
+                            <h4>Alice Smith</h4>
+                            <div class="review-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p>Excellent course! Very practical and well explained.</p>
+                </div>
+            </div>
+        </div>
+
+        <aside class="course-sidebar">
+            <div class="sidebar-card">
+                <div class="video-preview">
+                    <i class="fas fa-play-circle"></i>
+                    <span>Preview</span>
+                </div>
+                <div class="sidebar-content">
+                    <h3>This course includes:</h3>
+                    <ul class="course-features">
+                        <li><i class="fas fa-video"></i> 40 hours video</li>
+                        <li><i class="fas fa-file-alt"></i> 15 articles</li>
+                        <li><i class="fas fa-infinity"></i> Lifetime access</li>
+                        <li><i class="fas fa-certificate"></i> Certificate</li>
+                    </ul>
+                    <button class="btn btn-primary btn-block">Enroll Now</button>
+                </div>
+            </div>
+        </aside>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 LearnHub. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="course-detail.js"></script>
+</body>
+</html>
